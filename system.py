@@ -59,3 +59,5 @@ recommended_movies = movies_to_recommend.sort_values(ascending=False).head(3)
 print(f"\n🎥 Top 3 Movie Recommendations for User {target_user}:\n")
 for i, movie in enumerate(recommended_movies.index, 1):
     print(f"{i}. {movie}")
+
+
