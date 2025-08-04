@@ -1,8 +1,3 @@
-"""
-🎬 Movie Recommendation System using MovieLens 100k
-👨‍💻 Method: User-User Collaborative Filtering
-📦 Dataset: MovieLens 100k (u.data + u.item)
-"""
 
 import pandas as pd
 from sklearn.metrics.pairwise import cosine_similarity
